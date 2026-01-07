@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<View collection="WOA23_1.00deg_all-years_annual" xview="0.23">
+<GeographicMap>
+<MapDomain lat_min="-90.00000" lat_max="90.00000" lon_min="-275.91615" lon_max="84.08385"/>
+</GeographicMap>
+<MapWindow>
+<Symbol small_size="0.1" color="1" type="0" size="-0.1"/>
+<Annotation style="1" font_size="20"/>
+<Window>
+<Geometry x_left="-275.916" x_right="84.0838" y_offset_bb="1.5" y_top="90" x_offset_bb="1" y_bottom="-90" x_projection="100" y_length_bb="6.6" y_projection="100" x_length_bb="8.5"/>
+</Window>
+</MapWindow>
+<Section section_name="Atlantic" coordinate="2" width="0.2" bathymetry_name="GEBCO_2023_6x6min_Global.nc">
+<xNodes>-22.433,-22.433</xNodes>
+<yNodes>69.3516,-79.6758</yNodes>
+</Section>
+<PickedStations>
+<Station symbol_type="0" text_alignment="2" sequence_id="17690" fill_color="4" accession_number="17690" frame_color="4" line_style="0" line_color="4" frame_width="1"/>
+</PickedStations>
+<DataWindow>
+<AxisVariables>
+<!--Temperature [degC]-->
+<xAxis var_id="1" var_list="1" is_reversed="F"/>
+<!--Depth [m]-->
+<yAxis var_id="0" var_list="1" is_reversed="T"/>
+</AxisVariables>
+<Modes plot_mode="0" window_mode="0" window_type="0"/>
+<DataMark color="17" size="0.2"/>
+<Window>
+<Geometry x_left="-5" x_right="35" y_offset_bb="10.5" y_top="0" x_offset_bb="2" y_bottom="5000" y_length_bb="8.8" x_length_bb="6.8"/>
+<GraphicsObjects>
+<GObject is_automatic="T" own_coordinates="F" type="1" dragging="F" clipping="F" post_data="T">
+<Annotation y_coordinate="14.9" text_alignment="2" text_color="0" frame_type="0" font_size="11.6994" angle="90" text="Depth [m]" background_color="-1" frame_color="-1" frame_width="-1" x_coordinate="1.17456"/>
+</GObject>
+<GObject is_automatic="T" own_coordinates="F" type="1" dragging="F" clipping="F" post_data="T">
+<Annotation y_coordinate="9.89474" text_alignment="1" text_color="0" frame_type="0" font_size="11.6994" angle="0" text="Temperature [degC]" background_color="-1" frame_color="-1" frame_width="-1" x_coordinate="5.4"/>
+</GObject>
+</GraphicsObjects>
+</Window>
+</DataWindow>
+<DataWindow>
+<AxisVariables>
+<!--Longitude-->
+<xAxis var_id="0" var_list="2" is_reversed="F"/>
+<!--Latitude-->
+<yAxis var_id="1" var_list="2" is_reversed="F"/>
+<!--Temperature [degC] @ Depth [m]=first-->
+<zAxis var_id="4" var_list="2" is_reversed="F"/>
+</AxisVariables>
+<Modes plot_mode="0" window_mode="3" window_type="0"/>
+<DataMark color="17" size="0.2"/>
+<Window>
+<Geometry x_left="-275.916" x_right="84.0838" y_offset_bb="10.2" y_top="90" x_offset_bb="10.3" y_bottom="-90" x_projection="100" y_length_bb="9.3" y_projection="100" x_length_bb="16.5"/>
+<ColorScale z_range_start="-5" z_range_end="35"/>
+<GraphicsObjects>
+<GObject is_automatic="T" own_coordinates="F" type="1" dragging="F" clipping="F" post_data="T">
+<Annotation y_coordinate="19.3537" text_alignment="4" text_color="0" frame_type="0" font_size="15.2927" angle="0" text="Temperature [degC] @ Depth [m]=first" background_color="-1" frame_color="-1" frame_width="-1" x_coordinate="26.8"/>
+</GObject>
+</GraphicsObjects>
+</Window>
+</DataWindow>
+<DataWindow>
+<AxisVariables>
+<!--Section Latitude-->
+<xAxis var_id="200000" var_list="1" is_reversed="F"/>
+<!--Depth [m]-->
+<yAxis var_id="0" var_list="1" is_reversed="T"/>
+<!--Temperature [degC]-->
+<zAxis var_id="1" var_list="1" is_reversed="F"/>
+</AxisVariables>
+<Modes plot_mode="2" window_mode="2" window_type="0"/>
+<Gridding y_scale_length="0.995846" draw_shaded="T" auto_scale_lengths="T" x_scale_length="0.420171"/>
+<BadEstimateHiding hide="T" max_distance="3"/>
+<DataMark color="17" size="0.2"/>
+<Window>
+<Geometry x_left="-79.6758" x_right="69.3516" y_offset_bb="2" y_top="0" x_offset_bb="11.4" y_bottom="5500" y_length_bb="7.2" x_length_bb="15.5"/>
+<ColorScale z_range_start="-5" z_range_end="35"/>
+<GraphicsObjects>
+<GObject is_automatic="T" own_coordinates="F" type="1" dragging="F" clipping="F" post_data="T">
+<Annotation y_coordinate="9.49387" text_alignment="4" text_color="0" frame_type="0" font_size="14.6173" angle="0" text="Temperature [degC]" background_color="-1" frame_color="-1" frame_width="-1" x_coordinate="26.9"/>
+</GObject>
+<GObject is_automatic="T" own_coordinates="F" type="1" dragging="F" clipping="F" post_data="T">
+<Annotation y_coordinate="5.6" text_alignment="2" text_color="0" frame_type="0" font_size="13.4929" angle="90" text="Depth [m]" background_color="-1" frame_color="-1" frame_width="-1" x_coordinate="10.4673"/>
+</GObject>
+</GraphicsObjects>
+</Window>
+</DataWindow>
+<BasicVariables>
+<!--Depth [m]-->
+<Variable max_value="5500.0" var_id="0" min_value="0.0"/>
+<!--Temperature [degC]-->
+<Variable max_value="35.0000" var_id="1" min_value="-5.0000"/>
+<!--Salinity [psu]-->
+<Variable max_value="35.00000" var_id="2" min_value="-5.00000"/>
+<!--Oxygen [μmol/kg]-->
+<Variable max_value="40.00" var_id="3" min_value="20.00"/>
+<!--Oxygen Saturation [%]-->
+<Variable max_value="800.000" var_id="4" min_value="-200.000"/>
+<!--AOU [μmol/kg]-->
+<Variable max_value="5.000" var_id="5" min_value="-4.000"/>
+<!--Nitrate [μmol/kg]-->
+<Variable max_value="100.000" var_id="7" min_value="-50.000"/>
+<!--Mean Salinity [psu]-->
+<Variable max_value="2400.00000" var_id="10" min_value="1700.00000"/>
+<!--Mean Silicate [μmol/kg]-->
+<Variable max_value="2.000" var_id="16" min_value="-1.000"/>
+<!--Data Count Temperature-->
+<Variable max_value="250.0" var_id="17" min_value="-300.0"/>
+</BasicVariables>
+<IsoSurfaceVariables>
+<!--Temperature [degC] @ Depth [m]=first-->
+<IsoVariable var_id="1" surface_var_id="0" surface_value="first"/>
+<!--Salinity [psu] @ Depth [m]=first-->
+<IsoVariable var_id="2" surface_var_id="0" surface_value="first"/>
+<!--Oxygen [μmol/kg] @ Depth [m]=first-->
+<IsoVariable var_id="3" surface_var_id="0" surface_value="first"/>
+<!--Oxygen Saturation [%] @ Depth [m]=first-->
+<IsoVariable var_id="4" surface_var_id="0" surface_value="first"/>
+</IsoSurfaceVariables>
+<CurrentSelection sampleID="0" stationID="17421"/>
+</View>
